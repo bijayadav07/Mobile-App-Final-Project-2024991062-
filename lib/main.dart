@@ -15,7 +15,7 @@ class RecipeExplorerApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       title: 'Recipe Explorer',
-      theme: ThemeData(primarySwatch: Colors.orange, useMaterial3: true),
+      theme: ThemeData(primarySwatch: Colors.teal, useMaterial3: true),
       home: const MainContainerScreen(),
       debugShowCheckedModeBanner: false,
     );

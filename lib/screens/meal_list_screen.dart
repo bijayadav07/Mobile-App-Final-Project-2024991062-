@@ -46,7 +46,7 @@ class _MealListScreenState extends State<MealListScreen> {
                 children: [
                   const Text(
                     'Error loading meals. Check connection.',
-                    style: TextStyle(color: Colors.red),
+                    style: TextStyle(color: Colors.deepOrange),
                   ),
                   const SizedBox(height: 10),
                   ElevatedButton(
